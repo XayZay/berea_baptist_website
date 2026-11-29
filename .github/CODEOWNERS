@@ -1,0 +1,3 @@
+# TODO(owner): replace with the GitHub username(s) responsible for finance review.
+/src/data/giving.json @OWNER
+/src/pages/give.astro @OWNER

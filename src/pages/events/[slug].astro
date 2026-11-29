@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/BaseLayout.astro'; import { getEvents } from '../../lib/sheets'; import { eventIcs } from '../../lib/dates';
+export async function getStaticPaths(){const events=await getEvents();return events.map(e=>({params:{slug:e.slug},props:{event:e}}));}const {event}=Astro.props;const ics=`data:text/calendar;charset=utf-8,${encodeURIComponent(eventIcs(event))}`;
+---
+<Base title={event.title} description={event.description}><section class="section"><article class="shell prose"><p class="muted">{event.category}</p><h1>{event.title}</h1><p><strong>When:</strong> {event.start}{event.end && ` – ${event.end}`}<br/><strong>Where:</strong> {event.location}</p><p>{event.description}</p><a class="button" href={ics} download={`${event.slug}.ics`}>Add to calendar</a></article></section></Base>

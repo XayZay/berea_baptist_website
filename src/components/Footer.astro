@@ -1,0 +1,4 @@
+---
+import { site } from '../data/site'; import services from '../data/services.json';
+---
+<footer class="footer"><div class="shell grid"><section><strong>{site.name}</strong><p>{site.address}</p><a href={site.mapsUrl}>Get directions</a></section><section><strong>Gather with us</strong><p>Worship Service<br />Sundays, 9:00–10:45 am</p><a href="/visit">All service times</a></section><section><strong>Stay connected</strong><p><a href={site.socials.facebook}>Facebook</a> · <a href={site.socials.instagram}>Instagram</a> · <a href={site.socials.x}>X</a></p><p><a href="/give">Give to Berea</a> · <a href="/privacy">Privacy</a></p></section></div><div class="shell small"><p>© {new Date().getFullYear()} Berea Baptist Church. All rights reserved.</p></div></footer>

@@ -1,0 +1,1 @@
+export function youtubeId(url: string) { try { const u=new URL(url); if(u.hostname==='youtu.be') return u.pathname.slice(1); if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)) return u.searchParams.get('v') || (u.pathname.match(/\/(shorts|embed)\/([^/]+)/)?.[2] ?? null); } catch {} return null; }

@@ -1,0 +1,8 @@
+[
+  {"id":"sunday-worship","name":"Worship Service","recurrence":{"freq":"weekly","day":"Sunday"},"start":"09:00","end":"10:45","streamed":false},
+  {"id":"sunday-school","name":"Sunday School & Membership Class","recurrence":{"freq":"weekly","day":"Sunday"},"start":"10:45","end":"11:20","streamed":false},
+  {"id":"discipleship","name":"Discipleship Lifestyle","recurrence":{"freq":"weekly","day":"Sunday"},"start":"11:20","end":"11:55","streamed":false},
+  {"id":"midweek","name":"Midweek Service","recurrence":{"freq":"weekly","day":"Wednesday"},"start":"17:30","end":"19:00","streamed":false},
+  {"id":"when-saints-pray","name":"When Saints Pray","recurrence":{"freq":"weekly","day":"Saturday"},"start":"07:00","end":"08:00","streamed":false},
+  {"id":"aglow-vigil","name":"Aglow Night Vigil","recurrence":{"freq":"monthly","nth":"last","day":"Friday"},"start":"20:00","end":null,"streamed":false}
+]

@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/BaseLayout.astro'; import { getSermons } from '../../lib/sheets'; import { youtubeId } from '../../lib/youtube';
+export async function getStaticPaths(){const sermons=await getSermons();return sermons.map(s=>({params:{slug:s.slug},props:{sermon:s}}));} const {sermon}=Astro.props; const id=youtubeId(sermon.youtube_url);
+---
+<Base title={sermon.title} description={sermon.description}><section class="section"><article class="shell prose"><p class="muted">{sermon.date} · {sermon.speaker}</p><h1>{sermon.title}</h1><p>{sermon.series} · {sermon.scripture}</p>{id&&<iframe class="video" title={sermon.title} src={`https://www.youtube-nocookie.com/embed/${id}`} loading="lazy" allowfullscreen></iframe>}<p>{sermon.description}</p><a href="/sermons">← All sermons</a></article></section></Base>
